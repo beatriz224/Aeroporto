@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aeroporto Inteligente - POO</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div id="app">
+        <header>
+            <h1>Aeroporto Inteligente</h1>
+            <p>Laboratório de Programação Orientada a Objetos</p>
+        </header>
+
+        <main>
+            <div class="card">
+                <div class="card-header">
+                    <h2>Controle de Voo</h2>
+                    <span id="status-badge" class="badge">No Pátio</span>
+                </div>
+
+                <div class="airport-view">
+                    <div id="airplane" class="airplane">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M17.8 19.2L16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.3c.4-.2.6-.7.5-1.1z"></path>
+                        </svg>
+                    </div>
+                    <div class="ground-line"></div>
+                    <div class="telemetry">
+                        <div>ALTITUDE: <span id="alt-val">0</span>m</div>
+                        <div>CÓDIGO: <span id="cod-val">AD123</span></div>
+                    </div>
+                </div>
+
+                <div class="flight-data">
+                    <div class="field">
+                        <label>Origem</label>
+                        <input type="text" id="origem-in" value="Curitiba (CWB)">
+                    </div>
+                    <div class="field">
+                        <label>Destino</label>
+                        <input type="text" id="destino-in" value="São Paulo (CGH)">
+                    </div>
+                </div>
+
+                <div class="actions">
+                    <button id="btn-decolar">Decolar</button>
+                    <button id="btn-pousar">Pousar</button>
+                    <button id="btn-subir">Subir +1000m</button>
+                    <button id="btn-atrasar" class="danger">Atrasar</button>
+                </div>
+            </div>
+
+            <div class="console">
+                <div class="console-header">
+                    <span>Objeto: Voo</span>
+                    <div class="status-dot"></div>
+                </div>
+                <pre id="json-output"></pre>
+            </div>
+        </main>
+    </div>
+    <script src="/src/main.js" type="module"></script>
+</body>
+</html>
+
